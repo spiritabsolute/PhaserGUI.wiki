@@ -4,4 +4,5 @@ PhaserGui is helper for phaser framework that aims to ease development of graphi
 
 ### API
 [createWindow](https://github.com/spiritabsolute/PhaserGUI/wiki/createWindow)
+
 [showWindow](https://github.com/spiritabsolute/PhaserGUI/wiki/showWindow)
